@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 
 # 读取清洗好的数据
-df = pd.read_csv(r"C:\Users\18015\Desktop\机器学习大作业\diabetes_clean.csv")
+df = pd.read_csv("diabetes_clean.csv")
 
 X = df.drop("outcome", axis=1)
 y = df["outcome"]
